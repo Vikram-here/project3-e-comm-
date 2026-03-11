@@ -1,16 +1,21 @@
-# React + Vite
+ 🚀 Just Completed a New E-Commerce Website Project!
+ 
+Excited to share that I’ve successfully built a fully functional E-Commerce website using React.js.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+🔧 Technologies Used:
 
-Currently, two official plugins are available:
+• React.js
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+• Bootstrap Framework
 
-## React Compiler
+💡 Key Features Implemented:
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+• Efficient state management using Context API
 
-## Expanding the ESLint configuration
+• Routing with React Router DOM for smooth navigation
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+• Dynamic product listings using array methods like map() and filter()
+
+• Fully functional shopping cart using Context API
+
+This project helped me strengthen my understanding of component-based architecture, state management, and modern frontend development practices.
