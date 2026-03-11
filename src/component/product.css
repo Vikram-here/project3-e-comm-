@@ -1,0 +1,22 @@
+*{
+    margin:0px;
+    padding:0px;
+}
+
+.prod-page{
+    height:100%;
+    width:100%;
+    padding:3rem;
+    padding-top:5rem;
+}
+.head{
+    padding:2rem;
+}
+ 
+.card-r{
+    margin:1rem;
+}
+.headline{
+    padding-left:2rem;
+    font-size:18px;
+}

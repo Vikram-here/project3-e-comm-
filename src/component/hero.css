@@ -1,0 +1,95 @@
+* {
+    margin: 0;
+    padding: 0;
+    
+    
+}
+.h-head{
+ font-family: "Cinzel Decorative", serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size:70px;
+}
+.hero{
+    background-color:rgb(15, 24, 31);
+    color:rgb(255, 255, 255);
+    height:45rem;
+    width:100%;
+     
+     
+    
+
+      
+     display: flex;
+     align-items:center;
+     justify-content:space-between;
+}
+.desc-main{
+    margin-left:5rem;
+    width:100%;
+    margin-right:20rem;
+    
+     
+    
+}
+.desc{
+    display: flex;
+    width: 100%;
+    display: flex;
+    align-items: center;
+
+}
+.cont{
+    height: 10rem;
+    width:90rem;
+}
+.photo{
+    background-image: url("model2.png");
+     background-repeat:no-repeat;
+  background-size:cover;
+  background-position: center;
+  height:45rem;
+  width:40rem;
+   
+   
+  
+  
+  
+     
+}
+.edition{
+    display:flex;
+    justify-content:space-between;
+    margin:3rem;
+    
+}
+.product-head{
+   font-family: "Orbitron", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+   
+   
+}
+.shop{
+font-size:1.2em;
+padding-left:4rem;
+padding-right:4rem;
+padding-top:0.5rem;
+padding-bottom:0.5rem;
+margin-top:2rem;
+border-radius:20px;
+}
+.shoping{
+    margin-top:2rem;
+    height:2.5rem;
+    width:10rem;
+    background-color: aliceblue;
+    color:black;
+    border-radius:20px;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+ 
+ 

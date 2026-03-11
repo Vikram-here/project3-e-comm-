@@ -1,0 +1,45 @@
+.footer{
+
+    display:flex;
+    justify-content:space-between;
+    align-items: center;
+    
+    margin-top:2rem;
+    background-color:  rgb(252 241 233);
+    height:20rem;
+    width:100%;
+}
+.subscribe p{
+    font-size:3rem;
+    
+}
+.icon{
+    display: flex;
+    margin-top:1rem;
+    justify-content:space-evenly;
+    align-items: center;
+    font-size:1.5rem;
+}
+.space{
+    margin:2rem;
+}
+.social{
+     display: flex;
+     align-items: center;
+     
+      
+
+}
+.social h2{
+font-size:4rem;
+}
+.copyright-r{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height:3rem;
+    background-color:  rgb(252,241,233); 
+    width:100%;
+    border-top:2px solid black;
+
+}

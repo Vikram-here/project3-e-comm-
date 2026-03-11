@@ -1,0 +1,16 @@
+.login-info{
+padding-top: 5rem;
+display:flex;
+justify-content: center;
+align-items:center;
+ 
+ 
+}
+.log-form{
+    margin:4rem;
+    background-color:rgb(255, 255, 255);
+    padding:5rem;
+    border-radius:25px;
+    box-shadow: 2px 3px 15px black;
+}
+ 

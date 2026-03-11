@@ -1,0 +1,92 @@
+* {
+    margin: 0;
+    padding: 0;
+    
+}
+.logo{
+    margin-left: 2rem;
+}
+
+.list-r{
+    display: flex;
+    align-items: center;
+}
+
+.nav-r{
+    display:flex;
+    height:4rem;
+    width:100%;
+    /* border-radius:10px; */
+    background-color:rgb(252, 252, 253);
+    box-shadow: 3px 3px 2px rgb(28, 27, 27,0.7);;
+
+    align-items:center;
+    justify-content: space-between;
+    /* border-bottom:3px solid rgb(41, 40, 40);   */
+    position: fixed;
+    
+    
+}
+ul{
+     list-style-type:none;
+}
+.item-r{
+        display:flex;
+        justify-content:space-around;
+        font-size:17px;
+        align-items:center;
+         
+
+}
+li{
+    margin:1rem;
+    list-style:none;
+}
+.head-r{
+   font-family: "Cinzel Decorative", serif;
+  font-weight:700;
+  font-style: normal;
+}
+.font{
+     font-family: "Afacad", sans-serif;
+  font-optical-sizing:auto;
+  font-weight:400;
+  font-style: normal;
+   
+  
+
+}
+.auth-r{
+    display:flex;
+    font-size: 17px;
+    align-items: center;
+    
+}
+.log{
+        margin:3rem;
+
+}
+.cart{
+    margin:3rem;
+}
+.prime-r{
+    font-size:20px;
+    font-family: "Cinzel Decorative", serif;
+  font-weight:400;
+  font-style: normal;
+  
+}
+.no-underline{
+    text-decoration:none;
+    color:black;
+}
+.navigation{
+    
+     
+    border-bottom:2px solid black;
+}
+
+li a {
+    text-decoration: none;
+    color:black;
+}
