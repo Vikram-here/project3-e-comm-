@@ -7,7 +7,7 @@ import Contact from './component/Contact';
  
 import Home from './Home';
 
-import {createBrowserRouter,RouterProvider} from 'react-router-dom'
+import {createHashRouter,RouterProvider} from 'react-router-dom'
 import Footer from './component/Footer';
 import Login from './component/Login';
 import { CartProvider } from './context/cartContext';
@@ -16,7 +16,7 @@ import Cart from './component/Cart';
  
 
 function App() {
-  const router=createBrowserRouter([
+  const router=createHashRouter([
     {
       path:"/",
       element:< >
